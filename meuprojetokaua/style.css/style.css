@@ -1,0 +1,23 @@
+body{
+background-image: url(../imgs/earth-from-outer-space-atni7nvxz8n7vfbq.jpg);
+
+background-repeat: no-repeat;       
+  background-size: cover;            
+  background-position: center;        
+  background-attachment: fixed;;
+
+color: aliceblue;
+
+
+
+
+
+
+
+
+}
+main{
+  width: 70%;
+  margin: auto;
+  
+}
